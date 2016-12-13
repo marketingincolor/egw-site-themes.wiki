@@ -12,10 +12,10 @@ This GitHub repository includes only themes for use on the MyEvergreenWellness p
 ##Other Important Information
 | Table of Contents |
 | ------------------|
-| Theme Information |
-| Plugin Information| 
-| Git Information   |
-| Functions         |
-| Constants         |
-| Open EGW Project  |
-| Issues            |
+| [Theme Information](https://github.com/marketingincolor/egw-site-themes/wiki/Theme-Information) |
+| [Plugin Information](https://github.com/marketingincolor/egw-site-themes/wiki/Plugin-Information)| 
+| [Git Information](https://github.com/marketingincolor/egw-site-themes/wiki/Git-Information)  |
+| [Functions](https://github.com/marketingincolor/egw-site-themes/wiki/Functions)         |
+| [Constants](https://github.com/marketingincolor/egw-site-themes/wiki/Constants)         |
+| [Open EGW Project](https://github.com/marketingincolor/egw-site-themes/wiki/Open-EGW-Project)  |
+| [Issues](https://github.com/marketingincolor/egw-site-themes/wiki/Issues)            |
