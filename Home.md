@@ -11,6 +11,7 @@ Collection of all WordPress themes for EGW Project, including the primary "paren
 This GitHub repository includes only themes for use on the MyEvergreenWellness project. New developers working on the project for the first time should add these themes to their local WordPress codebase. The codebase is easily obtained via FTP from the PRODUCTION or DEV servers.
 
 ##Other Important Information
+
 | Table of Contents |
 | ------------------|
 | [Theme Information](https://github.com/marketingincolor/egw-site-themes/wiki/Theme-Information) |
